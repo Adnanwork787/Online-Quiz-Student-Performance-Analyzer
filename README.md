@@ -1,45 +1,34 @@
 # Online Quiz & Student Performance Analyzer
 
-## Project Description
-The Online Quiz & Student Performance Analyzer is a web-based application that allows students to register, attempt quizzes, and view their results.
+## About This Submission
 
-The system uses Python, Flask, HTML, CSS, MySQL, and Matplotlib.
+This project was developed earlier as part of our coursework. The original working project has been preserved in the `main` branch.
 
-## Features
-- Student registration
-- Online multiple-choice quizzes
-- Automatic score calculation
-- Saving quiz results in MySQL
-- Quiz performance analysis
-- Average quiz score chart
-- Passed and failed students chart
+We created this separate `teacher-submission` branch to organize the completed project according to the folder structure and submission requirements provided by our instructor.
 
-## Technologies Used
-- Python
-- Flask
-- HTML
-- CSS
-- Bootstrap
-- MySQL
-- Matplotlib
-- Git and GitHub
+The purpose of this organization is to make the project files easier to find, review, and understand. It does not represent a new project or a second implementation. It is the organized submission version of our existing project.
 
-## Project Structure
-- `backend/` – Python and Flask files
-- `frontend/` – HTML and CSS files
-- `analytics/` – Chart generation code
+## Folder and File Details
 
-## How to Run
-1. Install Python and MySQL.
-2. Install the required Python libraries.
-3. Set up the MySQL database.
-4. Configure your local database connection.
-5. Open the project folder in VS Code.
-6. Run `python backend/app.py`.
-7. Open `http://127.0.0.1:5000` in your browser.
+**1. HTML Folder**
 
-## Team Members
+Contains the website pages and CSS stylesheet used for the project's frontend.
+
+**2. Python Folder**
+
+Contains the Python application files, analytics chart image, and MySQL database export file (`OnlineQuizDB.sql`).
+
+**3. Project Report**
+
+The Word document contains the project documentation, database design, implementation details, screenshots, and testing.
+
+## Original Project
+
+The original project structure and working files remain available in the `main` branch. They have been kept unchanged to preserve the original development work.
+
+## Project Team
+
 - Adnan
 - Saad Raza
-- Shayan
 - Abeer
+- Shayan Ali
